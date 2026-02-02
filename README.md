@@ -1,0 +1,2 @@
+# ZnewsBlog
+Everything GEN-Z
